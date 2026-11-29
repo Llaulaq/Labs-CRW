@@ -14,7 +14,7 @@ IDE: Visual Studio 2022
 - [x] ЛР3 — 100 и 1 монета: [проект](lab3/CMakeProjectlab3/) · [отчёт](lab3/Отчет_ЛР3.docx)
 - [x] ЛР4 — Три толстяка: [проект](lab4/CMakeProjectLab4/) · [отчёт](lab4/Отчет_ЛР4.docx)
 - [x] ЛР5 — Самодельный мьютекс: [проект](lab5/CMakeProjectLab5/) · [отчёт](lab5/Отчет_ЛР5.docx)
-- [ ] ЛР6 — Корутины
+- [x] ЛР6 — Корутины: [проект](lab6/CMakeProjectLab6/) · [отчёт](lab6/Отчет_ЛР6.docx)
 
 ## Структура
 
