@@ -15,6 +15,7 @@ IDE: Visual Studio 2022
 - [x] ЛР4 — Три толстяка: [проект](lab4/CMakeProjectLab4/) · [отчёт](lab4/Отчет_ЛР4.docx)
 - [x] ЛР5 — Самодельный мьютекс: [проект](lab5/CMakeProjectLab5/) · [отчёт](lab5/Отчет_ЛР5.docx)
 - [x] ЛР6 — Корутины: [проект](lab6/CMakeProjectLab6/) · [отчёт](lab6/Отчет_ЛР6.docx)
+- [x] ЛР7 — UDP/TCP сокеты: [проект](lab7/CMakeProjectLab7/) · [отчёт](lab7/Отчет_ЛР7.docx)
 
 ## Структура
 
