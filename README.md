@@ -16,6 +16,7 @@ IDE: Visual Studio 2022
 - [x] ЛР5 — Самодельный мьютекс: [проект](lab5/CMakeProjectLab5/) · [отчёт](lab5/Отчет_ЛР5.docx)
 - [x] ЛР6 — Корутины: [проект](lab6/CMakeProjectLab6/) · [отчёт](lab6/Отчет_ЛР6.docx)
 - [x] ЛР7 — UDP/TCP сокеты: [проект](lab7/CMakeProjectLab7/) · [отчёт](lab7/Отчет_ЛР7.docx)
+- [x] ЛРX — Lock-free стек: [проект](labX/CMakeProjectLabX/) · [отчёт](labX/Отчет_ЛРX.docx)
 
 ## Структура
 
